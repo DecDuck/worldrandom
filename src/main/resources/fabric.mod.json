@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "worldrandom",
+	"version": "${version}",
+	"name": "World Random",
+	"description": "Keeps terrain tied to the world seed, but drives structures, ores, features and slime chunks from a hidden per-world secret.",
+	"authors": [
+		"DecDuck"
+	],
+	"environment": "*",
+	"mixins": [
+		"worldrandom.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ["26.4", "26.4.1"],
+		"java": ">=25"
+	}
+}

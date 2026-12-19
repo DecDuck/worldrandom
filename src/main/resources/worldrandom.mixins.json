@@ -1,0 +1,27 @@
+{
+	"required": true,
+	"package": "dev.decduck.worldrandom.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractSpreadingStructurePlacementMixin",
+		"CappedProcessorMixin",
+		"ChunkGeneratorStructureStateMixin",
+		"DesertPyramidPieceMixin",
+		"DesertPyramidStructureMixin",
+		"MinecraftServerMixin",
+		"NetherFossilPieceMixin",
+		"NoisesMixin",
+		"RandomSpreadStructurePlacementMixin",
+		"RandomStateMixin",
+		"SerializableChunkDataMixin",
+		"ServerLevelMixin",
+		"SlimeMixin",
+		"WorldgenRandomMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
